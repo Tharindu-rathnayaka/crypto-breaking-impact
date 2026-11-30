@@ -1,12 +1,5 @@
 {
   "seen": {
-    "https://www.coindesk.com/markets/2026/11/23/u-s-inflation-thanksgiving-trading-crypto-week-ahead": "2026-11-23T09:40:25.000Z",
-    "https://www.coindesk.com/tech/2026/11/23/moldyroost-malvertizing-campaign-uses-one-tap-iphone-hacks-to-hunt-crypto-wallet-keys-research-shows": "2026-11-23T07:45:30.000Z",
-    "https://www.coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack": "2026-11-23T07:18:45.000Z",
-    "https://cointelegraph.com/news/moldyroost-malware-drain-iphone-wallets-one-tap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": "2026-11-23T09:05:44.000Z",
-    "https://cointelegraph.com/markets/bitcoin-etfs-third-largest-weekly-outflows-1-8-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": "2026-11-23T08:08:52.000Z",
-    "https://www.theblock.co/news/business/2026-11-23-ark-buys-146-million-worth-anthropic-since-debut-444866": "2026-11-23T07:12:52.000Z",
-    "https://cryptoslate.com/bitcoins-smallest-miners-face-a-decade-old-payout-problem-that-may-require-middlemen/": "2026-11-23T09:00:52.000Z",
     "https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": "2026-11-23T21:04:03.000Z",
     "https://cointelegraph.com/news/kalshi-temporary-win-new-york-gambling-law-dispute?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": "2026-11-23T20:38:43.000Z",
     "https://cointelegraph.com/news/btcs-offloads-44m-eth-reduce-defi-debt-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": "2026-11-23T19:35:06.000Z",
@@ -144,6 +137,23 @@
     "https://cryptoslate.com/a-27-billion-parameter-ai-model-runs-faster-on-some-pcs-without-a-graphics-card/": "2026-11-29T22:10:16.000Z",
     "https://cryptoslate.com/indias-scaler-used-ai-agents-to-make-about-650000-call-attempts-in-three-months/": "2026-11-29T21:10:47.000Z",
     "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks": "2026-11-30T04:15:23.000Z",
-    "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": "2026-11-30T03:00:46.000Z"
+    "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": "2026-11-30T03:00:46.000Z",
+    "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect": "2026-11-30T15:53:47.000Z",
+    "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in": "2026-11-30T15:25:16.000Z",
+    "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing": "2026-11-30T15:08:11.000Z",
+    "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": "2026-11-30T13:56:04.000Z",
+    "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": "2026-11-30T13:21:58.000Z",
+    "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable": "2026-11-30T16:07:17.000Z",
+    "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes": "2026-11-30T13:37:59.000Z",
+    "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106": "2026-11-30T15:50:02.000Z",
+    "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095": "2026-11-30T14:47:51.000Z",
+    "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079": "2026-11-30T14:18:05.000Z",
+    "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite/": "2026-11-30T16:10:26.000Z",
+    "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/": "2026-11-30T15:30:49.000Z",
+    "https://cryptoslate.com/bitcoin-proposal-editor-plans-to-step-down-as-two-july-drafts-remain-open/": "2026-11-30T15:00:39.000Z",
+    "https://cryptoslate.com/spain-could-freeze-crypto-accounts-for-up-to-five-business-days/": "2026-11-30T14:00:53.000Z",
+    "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes": "2026-11-30T14:49:14.000Z",
+    "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million": "2026-11-30T14:23:45.000Z",
+    "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin": "2026-11-30T14:04:03.000Z"
   }
 }
